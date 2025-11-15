@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EdilAI – Preventivi e Assistenza Edile con AI</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#f7f7f7; color:#222; }
+    header { background:#1a1a1a; padding:20px; color:white; text-align:center; }
+    nav { display:flex; justify-content:center; gap:20px; margin-top:10px; }
+    nav a { color:white; text-decoration:none; font-weight:bold; }
+    .hero { padding:80px 20px; text-align:center; background:white; }
+    .hero h1 { font-size:42px; margin-bottom:10px; }
+    .hero p { font-size:20px; color:#555; }
+    .section { padding:60px 20px; max-width:900px; margin:auto; background:white; margin-top:20px; border-radius:12px; }
+    h2 { margin-bottom:20px; font-size:28px; }
+    .services-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; }
+    .service-box { background:#f0f0f0; padding:20px; border-radius:10px; }
+    footer { background:#1a1a1a; color:white; padding:30px; text-align:center; margin-top:40px; }
+    /* chatbot button */
+    #chatButton { position:fixed; bottom:20px; right:20px; background:#0078ff; color:white; border:none; padding:16px 22px; border-radius:50px; cursor:pointer; font-size:18px; }
+    /* chatbot window */
+    #chatWindow { display:none; position:fixed; bottom:80px; right:20px; width:350px; height:480px; background:white; border-radius:10px; box-shadow:0 0 15px rgba(0,0,0,0.2); overflow:hidden; }
+    #chatWindow iframe { width:100%; height:100%; border:none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>EdilAI</h1>
+  <nav>
+    <a href="#servizi">Servizi</a>
+    <a href="#preventivo">Preventivo AI</a>
+    <a href="#contatti">Contatti</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>La tua impresa edile, potenziata dall'Intelligenza Artificiale</h1>
+  <p>Preventivi immediati, consigli tecnici e assistenza 24/7 grazie al chatbot EdilAI.</p>
+</section>
+
+<section class="section" id="servizi">
+  <h2>Servizi</h2>
+  <div class="services-grid">
+    <div class="service-box"><h3>Ristrutturazioni</h3><p>Appartamenti, case, uffici con soluzioni su misura.</p></div>
+    <div class="service-box"><h3>Cartongesso</h3><p>Controsoffitti, velette, pareti e design personalizzati.</p></div>
+    <div class="service-box"><h3>Cappotti termici</h3><p>Efficienza energetica e isolamento professionale.</p></div>
+  </div>
+</section>
+
+<section class="section" id="preventivo">
+  <h2>Preventivo Rapido con AI</h2>
+  <p>Compila il form: EdilAI genera un preventivo stimato in 10 secondi.</p>
+
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfPreventivoFakeURL/viewform?embedded=true" width="100%" height="700"></iframe>
+</section>
+
+<section class="section" id="contatti">
+  <h2>Contatti</h2>
+  <p>Email: info@edilai.it</p>
+  <p>Telefono: +39 320 000 0000</p>
+</section>
+
+<footer>
+  © 2025 EdilAI – Tutti i diritti riservati
+</footer>
+
+<!-- Chatbot Button -->
+<button id="chatButton" onclick="document.getElementById('chatWindow').style.display='block'">Chat EdilAI</button>
+
+<!-- Chatbot Window -->
+<div id="chatWindow">
+  <iframe src="https://www.chatbase.co/chatbot-iframe/FAKE-ID-123"></iframe>
+</div>
+
+</body>
+</html>
